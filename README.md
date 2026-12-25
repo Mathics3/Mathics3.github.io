@@ -1,3 +1,3 @@
-# mathics.github.io
+# Mathics3.github.io
 
-Mathics home page
+Mathics3 home page on the Internet
